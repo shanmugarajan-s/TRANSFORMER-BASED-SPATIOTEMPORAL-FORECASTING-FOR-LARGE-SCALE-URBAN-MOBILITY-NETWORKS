@@ -1,0 +1,1192 @@
+[
+  {
+    "id": 0,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0675,
+    "lon": -117.65,
+    "name": "Detector #0 (I-10)"
+  },
+  {
+    "id": 1,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06755,
+    "lon": -117.64421,
+    "name": "Detector #1 (I-10)"
+  },
+  {
+    "id": 2,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0676,
+    "lon": -117.63843,
+    "name": "Detector #2 (I-10)"
+  },
+  {
+    "id": 3,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06765,
+    "lon": -117.63264,
+    "name": "Detector #3 (I-10)"
+  },
+  {
+    "id": 4,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0677,
+    "lon": -117.62685,
+    "name": "Detector #4 (I-10)"
+  },
+  {
+    "id": 5,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06775,
+    "lon": -117.62107,
+    "name": "Detector #5 (I-10)"
+  },
+  {
+    "id": 6,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0678,
+    "lon": -117.61528,
+    "name": "Detector #6 (I-10)"
+  },
+  {
+    "id": 7,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06784,
+    "lon": -117.60949,
+    "name": "Detector #7 (I-10)"
+  },
+  {
+    "id": 8,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06788,
+    "lon": -117.60371,
+    "name": "Detector #8 (I-10)"
+  },
+  {
+    "id": 9,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06791,
+    "lon": -117.59792,
+    "name": "Detector #9 (I-10)"
+  },
+  {
+    "id": 10,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06795,
+    "lon": -117.59214,
+    "name": "Detector #10 (I-10)"
+  },
+  {
+    "id": 11,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06799,
+    "lon": -117.58635,
+    "name": "Detector #11 (I-10)"
+  },
+  {
+    "id": 12,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06804,
+    "lon": -117.58056,
+    "name": "Detector #12 (I-10)"
+  },
+  {
+    "id": 13,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06808,
+    "lon": -117.57478,
+    "name": "Detector #13 (I-10)"
+  },
+  {
+    "id": 14,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06813,
+    "lon": -117.56899,
+    "name": "Detector #14 (I-10)"
+  },
+  {
+    "id": 15,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06817,
+    "lon": -117.5632,
+    "name": "Detector #15 (I-10)"
+  },
+  {
+    "id": 16,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06827,
+    "lon": -117.55742,
+    "name": "Detector #16 (I-10)"
+  },
+  {
+    "id": 17,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06843,
+    "lon": -117.55163,
+    "name": "Detector #17 (I-10)"
+  },
+  {
+    "id": 18,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06859,
+    "lon": -117.54585,
+    "name": "Detector #18 (I-10)"
+  },
+  {
+    "id": 19,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06863,
+    "lon": -117.54006,
+    "name": "Detector #19 (I-10)"
+  },
+  {
+    "id": 20,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06866,
+    "lon": -117.53428,
+    "name": "Detector #20 (I-10)"
+  },
+  {
+    "id": 21,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0687,
+    "lon": -117.52849,
+    "name": "Detector #21 (I-10)"
+  },
+  {
+    "id": 22,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06873,
+    "lon": -117.5227,
+    "name": "Detector #22 (I-10)"
+  },
+  {
+    "id": 23,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06876,
+    "lon": -117.51692,
+    "name": "Detector #23 (I-10)"
+  },
+  {
+    "id": 24,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06879,
+    "lon": -117.51113,
+    "name": "Detector #24 (I-10)"
+  },
+  {
+    "id": 25,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06881,
+    "lon": -117.50534,
+    "name": "Detector #25 (I-10)"
+  },
+  {
+    "id": 26,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06883,
+    "lon": -117.49956,
+    "name": "Detector #26 (I-10)"
+  },
+  {
+    "id": 27,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06884,
+    "lon": -117.49377,
+    "name": "Detector #27 (I-10)"
+  },
+  {
+    "id": 28,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0686,
+    "lon": -117.5455,
+    "name": "Detector #28 (I-10)"
+  },
+  {
+    "id": 29,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06887,
+    "lon": -117.4822,
+    "name": "Detector #29 (I-10)"
+  },
+  {
+    "id": 30,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06888,
+    "lon": -117.47641,
+    "name": "Detector #30 (I-10)"
+  },
+  {
+    "id": 31,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0689,
+    "lon": -117.47062,
+    "name": "Detector #31 (I-10)"
+  },
+  {
+    "id": 32,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06893,
+    "lon": -117.46484,
+    "name": "Detector #32 (I-10)"
+  },
+  {
+    "id": 33,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06896,
+    "lon": -117.45905,
+    "name": "Detector #33 (I-10)"
+  },
+  {
+    "id": 34,
+    "corridor": "I-10 Freeway",
+    "lat": 34.069,
+    "lon": -117.45326,
+    "name": "Detector #34 (I-10)"
+  },
+  {
+    "id": 35,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06903,
+    "lon": -117.44748,
+    "name": "Detector #35 (I-10)"
+  },
+  {
+    "id": 36,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06906,
+    "lon": -117.44169,
+    "name": "Detector #36 (I-10)"
+  },
+  {
+    "id": 37,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06909,
+    "lon": -117.4359,
+    "name": "Detector #37 (I-10)"
+  },
+  {
+    "id": 38,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06912,
+    "lon": -117.43012,
+    "name": "Detector #38 (I-10)"
+  },
+  {
+    "id": 39,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06915,
+    "lon": -117.42433,
+    "name": "Detector #39 (I-10)"
+  },
+  {
+    "id": 40,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06917,
+    "lon": -117.41854,
+    "name": "Detector #40 (I-10)"
+  },
+  {
+    "id": 41,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0692,
+    "lon": -117.41276,
+    "name": "Detector #41 (I-10)"
+  },
+  {
+    "id": 42,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06922,
+    "lon": -117.40697,
+    "name": "Detector #42 (I-10)"
+  },
+  {
+    "id": 43,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06925,
+    "lon": -117.40118,
+    "name": "Detector #43 (I-10)"
+  },
+  {
+    "id": 44,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06928,
+    "lon": -117.3954,
+    "name": "Detector #44 (I-10)"
+  },
+  {
+    "id": 45,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0693,
+    "lon": -117.38961,
+    "name": "Detector #45 (I-10)"
+  },
+  {
+    "id": 46,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06934,
+    "lon": -117.38382,
+    "name": "Detector #46 (I-10)"
+  },
+  {
+    "id": 47,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06938,
+    "lon": -117.37804,
+    "name": "Detector #47 (I-10)"
+  },
+  {
+    "id": 48,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06942,
+    "lon": -117.37225,
+    "name": "Detector #48 (I-10)"
+  },
+  {
+    "id": 49,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06946,
+    "lon": -117.36646,
+    "name": "Detector #49 (I-10)"
+  },
+  {
+    "id": 50,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0695,
+    "lon": -117.36068,
+    "name": "Detector #50 (I-10)"
+  },
+  {
+    "id": 51,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06953,
+    "lon": -117.35489,
+    "name": "Detector #51 (I-10)"
+  },
+  {
+    "id": 52,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06957,
+    "lon": -117.3491,
+    "name": "Detector #52 (I-10)"
+  },
+  {
+    "id": 53,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06961,
+    "lon": -117.34332,
+    "name": "Detector #53 (I-10)"
+  },
+  {
+    "id": 54,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06965,
+    "lon": -117.33753,
+    "name": "Detector #54 (I-10)"
+  },
+  {
+    "id": 55,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06969,
+    "lon": -117.33175,
+    "name": "Detector #55 (I-10)"
+  },
+  {
+    "id": 56,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06973,
+    "lon": -117.32596,
+    "name": "Detector #56 (I-10)"
+  },
+  {
+    "id": 57,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06977,
+    "lon": -117.32017,
+    "name": "Detector #57 (I-10)"
+  },
+  {
+    "id": 58,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06974,
+    "lon": -117.31439,
+    "name": "Detector #58 (I-10)"
+  },
+  {
+    "id": 59,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0692,
+    "lon": -117.30864,
+    "name": "Detector #59 (I-10)"
+  },
+  {
+    "id": 60,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06865,
+    "lon": -117.30289,
+    "name": "Detector #60 (I-10)"
+  },
+  {
+    "id": 61,
+    "corridor": "I-10 Freeway",
+    "lat": 34.0681,
+    "lon": -117.29714,
+    "name": "Detector #61 (I-10)"
+  },
+  {
+    "id": 62,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06756,
+    "lon": -117.29139,
+    "name": "Detector #62 (I-10)"
+  },
+  {
+    "id": 63,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06701,
+    "lon": -117.28564,
+    "name": "Detector #63 (I-10)"
+  },
+  {
+    "id": 64,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06647,
+    "lon": -117.27989,
+    "name": "Detector #64 (I-10)"
+  },
+  {
+    "id": 65,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06593,
+    "lon": -117.27414,
+    "name": "Detector #65 (I-10)"
+  },
+  {
+    "id": 66,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06543,
+    "lon": -117.26839,
+    "name": "Detector #66 (I-10)"
+  },
+  {
+    "id": 67,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06494,
+    "lon": -117.26263,
+    "name": "Detector #67 (I-10)"
+  },
+  {
+    "id": 68,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06445,
+    "lon": -117.25688,
+    "name": "Detector #68 (I-10)"
+  },
+  {
+    "id": 69,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06395,
+    "lon": -117.25112,
+    "name": "Detector #69 (I-10)"
+  },
+  {
+    "id": 70,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06346,
+    "lon": -117.24536,
+    "name": "Detector #70 (I-10)"
+  },
+  {
+    "id": 71,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06296,
+    "lon": -117.23961,
+    "name": "Detector #71 (I-10)"
+  },
+  {
+    "id": 72,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06239,
+    "lon": -117.23386,
+    "name": "Detector #72 (I-10)"
+  },
+  {
+    "id": 73,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06181,
+    "lon": -117.22812,
+    "name": "Detector #73 (I-10)"
+  },
+  {
+    "id": 74,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06124,
+    "lon": -117.22237,
+    "name": "Detector #74 (I-10)"
+  },
+  {
+    "id": 75,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06066,
+    "lon": -117.21663,
+    "name": "Detector #75 (I-10)"
+  },
+  {
+    "id": 76,
+    "corridor": "I-10 Freeway",
+    "lat": 34.06009,
+    "lon": -117.21088,
+    "name": "Detector #76 (I-10)"
+  },
+  {
+    "id": 77,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05951,
+    "lon": -117.20514,
+    "name": "Detector #77 (I-10)"
+  },
+  {
+    "id": 78,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05893,
+    "lon": -117.1994,
+    "name": "Detector #78 (I-10)"
+  },
+  {
+    "id": 79,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05828,
+    "lon": -117.19366,
+    "name": "Detector #79 (I-10)"
+  },
+  {
+    "id": 80,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05762,
+    "lon": -117.18793,
+    "name": "Detector #80 (I-10)"
+  },
+  {
+    "id": 81,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05697,
+    "lon": -117.1822,
+    "name": "Detector #81 (I-10)"
+  },
+  {
+    "id": 82,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05631,
+    "lon": -117.17647,
+    "name": "Detector #82 (I-10)"
+  },
+  {
+    "id": 83,
+    "corridor": "I-10 Freeway",
+    "lat": 34.05566,
+    "lon": -117.17073,
+    "name": "Detector #83 (I-10)"
+  },
+  {
+    "id": 84,
+    "corridor": "I-10 Freeway",
+    "lat": 34.055,
+    "lon": -117.165,
+    "name": "Detector #84 (I-10)"
+  },
+  {
+    "id": 85,
+    "corridor": "I-15 Freeway",
+    "lat": 33.935,
+    "lon": -117.562,
+    "name": "Detector #85 (I-15)"
+  },
+  {
+    "id": 86,
+    "corridor": "I-15 Freeway",
+    "lat": 33.93886,
+    "lon": -117.56174,
+    "name": "Detector #86 (I-15)"
+  },
+  {
+    "id": 87,
+    "corridor": "I-15 Freeway",
+    "lat": 33.94271,
+    "lon": -117.56149,
+    "name": "Detector #87 (I-15)"
+  },
+  {
+    "id": 88,
+    "corridor": "I-15 Freeway",
+    "lat": 33.94657,
+    "lon": -117.56123,
+    "name": "Detector #88 (I-15)"
+  },
+  {
+    "id": 89,
+    "corridor": "I-15 Freeway",
+    "lat": 33.95042,
+    "lon": -117.56097,
+    "name": "Detector #89 (I-15)"
+  },
+  {
+    "id": 90,
+    "corridor": "I-15 Freeway",
+    "lat": 33.95428,
+    "lon": -117.56071,
+    "name": "Detector #90 (I-15)"
+  },
+  {
+    "id": 91,
+    "corridor": "I-15 Freeway",
+    "lat": 33.95814,
+    "lon": -117.56046,
+    "name": "Detector #91 (I-15)"
+  },
+  {
+    "id": 92,
+    "corridor": "I-15 Freeway",
+    "lat": 33.96199,
+    "lon": -117.5602,
+    "name": "Detector #92 (I-15)"
+  },
+  {
+    "id": 93,
+    "corridor": "I-15 Freeway",
+    "lat": 33.96585,
+    "lon": -117.55989,
+    "name": "Detector #93 (I-15)"
+  },
+  {
+    "id": 94,
+    "corridor": "I-15 Freeway",
+    "lat": 33.96968,
+    "lon": -117.55938,
+    "name": "Detector #94 (I-15)"
+  },
+  {
+    "id": 95,
+    "corridor": "I-15 Freeway",
+    "lat": 33.97352,
+    "lon": -117.55886,
+    "name": "Detector #95 (I-15)"
+  },
+  {
+    "id": 96,
+    "corridor": "I-15 Freeway",
+    "lat": 33.97736,
+    "lon": -117.55835,
+    "name": "Detector #96 (I-15)"
+  },
+  {
+    "id": 97,
+    "corridor": "I-15 Freeway",
+    "lat": 33.9812,
+    "lon": -117.55784,
+    "name": "Detector #97 (I-15)"
+  },
+  {
+    "id": 98,
+    "corridor": "I-15 Freeway",
+    "lat": 33.98504,
+    "lon": -117.55733,
+    "name": "Detector #98 (I-15)"
+  },
+  {
+    "id": 99,
+    "corridor": "I-15 Freeway",
+    "lat": 33.98888,
+    "lon": -117.55682,
+    "name": "Detector #99 (I-15)"
+  },
+  {
+    "id": 100,
+    "corridor": "I-15 Freeway",
+    "lat": 33.99272,
+    "lon": -117.5563,
+    "name": "Detector #100 (I-15)"
+  },
+  {
+    "id": 101,
+    "corridor": "I-15 Freeway",
+    "lat": 33.99655,
+    "lon": -117.55574,
+    "name": "Detector #101 (I-15)"
+  },
+  {
+    "id": 102,
+    "corridor": "I-15 Freeway",
+    "lat": 34.00038,
+    "lon": -117.5551,
+    "name": "Detector #102 (I-15)"
+  },
+  {
+    "id": 103,
+    "corridor": "I-15 Freeway",
+    "lat": 34.0042,
+    "lon": -117.55447,
+    "name": "Detector #103 (I-15)"
+  },
+  {
+    "id": 104,
+    "corridor": "I-15 Freeway",
+    "lat": 34.00803,
+    "lon": -117.55383,
+    "name": "Detector #104 (I-15)"
+  },
+  {
+    "id": 105,
+    "corridor": "I-15 Freeway",
+    "lat": 34.0686,
+    "lon": -117.5455,
+    "name": "Detector #105 (I-15)"
+  },
+  {
+    "id": 106,
+    "corridor": "I-15 Freeway",
+    "lat": 34.01568,
+    "lon": -117.55255,
+    "name": "Detector #106 (I-15)"
+  },
+  {
+    "id": 107,
+    "corridor": "I-15 Freeway",
+    "lat": 34.0195,
+    "lon": -117.55192,
+    "name": "Detector #107 (I-15)"
+  },
+  {
+    "id": 108,
+    "corridor": "I-15 Freeway",
+    "lat": 34.02333,
+    "lon": -117.55128,
+    "name": "Detector #108 (I-15)"
+  },
+  {
+    "id": 109,
+    "corridor": "I-15 Freeway",
+    "lat": 34.02716,
+    "lon": -117.55068,
+    "name": "Detector #109 (I-15)"
+  },
+  {
+    "id": 110,
+    "corridor": "I-15 Freeway",
+    "lat": 34.03099,
+    "lon": -117.5501,
+    "name": "Detector #110 (I-15)"
+  },
+  {
+    "id": 111,
+    "corridor": "I-15 Freeway",
+    "lat": 34.03482,
+    "lon": -117.54953,
+    "name": "Detector #111 (I-15)"
+  },
+  {
+    "id": 112,
+    "corridor": "I-15 Freeway",
+    "lat": 34.03866,
+    "lon": -117.54895,
+    "name": "Detector #112 (I-15)"
+  },
+  {
+    "id": 113,
+    "corridor": "I-15 Freeway",
+    "lat": 34.04249,
+    "lon": -117.54838,
+    "name": "Detector #113 (I-15)"
+  },
+  {
+    "id": 114,
+    "corridor": "I-15 Freeway",
+    "lat": 34.04633,
+    "lon": -117.54787,
+    "name": "Detector #114 (I-15)"
+  },
+  {
+    "id": 115,
+    "corridor": "I-15 Freeway",
+    "lat": 34.05018,
+    "lon": -117.54748,
+    "name": "Detector #115 (I-15)"
+  },
+  {
+    "id": 116,
+    "corridor": "I-15 Freeway",
+    "lat": 34.05403,
+    "lon": -117.5471,
+    "name": "Detector #116 (I-15)"
+  },
+  {
+    "id": 117,
+    "corridor": "I-15 Freeway",
+    "lat": 34.05787,
+    "lon": -117.54671,
+    "name": "Detector #117 (I-15)"
+  },
+  {
+    "id": 118,
+    "corridor": "I-15 Freeway",
+    "lat": 34.06172,
+    "lon": -117.5463,
+    "name": "Detector #118 (I-15)"
+  },
+  {
+    "id": 119,
+    "corridor": "I-15 Freeway",
+    "lat": 34.06557,
+    "lon": -117.54585,
+    "name": "Detector #119 (I-15)"
+  },
+  {
+    "id": 120,
+    "corridor": "I-15 Freeway",
+    "lat": 34.06941,
+    "lon": -117.54542,
+    "name": "Detector #120 (I-15)"
+  },
+  {
+    "id": 121,
+    "corridor": "I-15 Freeway",
+    "lat": 34.07326,
+    "lon": -117.54506,
+    "name": "Detector #121 (I-15)"
+  },
+  {
+    "id": 122,
+    "corridor": "I-15 Freeway",
+    "lat": 34.07711,
+    "lon": -117.54469,
+    "name": "Detector #122 (I-15)"
+  },
+  {
+    "id": 123,
+    "corridor": "I-15 Freeway",
+    "lat": 34.08096,
+    "lon": -117.54433,
+    "name": "Detector #123 (I-15)"
+  },
+  {
+    "id": 124,
+    "corridor": "I-15 Freeway",
+    "lat": 34.08481,
+    "lon": -117.54396,
+    "name": "Detector #124 (I-15)"
+  },
+  {
+    "id": 125,
+    "corridor": "I-15 Freeway",
+    "lat": 34.08866,
+    "lon": -117.5436,
+    "name": "Detector #125 (I-15)"
+  },
+  {
+    "id": 126,
+    "corridor": "I-15 Freeway",
+    "lat": 34.09251,
+    "lon": -117.54324,
+    "name": "Detector #126 (I-15)"
+  },
+  {
+    "id": 127,
+    "corridor": "I-15 Freeway",
+    "lat": 34.09636,
+    "lon": -117.5428,
+    "name": "Detector #127 (I-15)"
+  },
+  {
+    "id": 128,
+    "corridor": "I-15 Freeway",
+    "lat": 34.10019,
+    "lon": -117.54222,
+    "name": "Detector #128 (I-15)"
+  },
+  {
+    "id": 129,
+    "corridor": "I-15 Freeway",
+    "lat": 34.10402,
+    "lon": -117.54165,
+    "name": "Detector #129 (I-15)"
+  },
+  {
+    "id": 130,
+    "corridor": "I-15 Freeway",
+    "lat": 34.10785,
+    "lon": -117.54107,
+    "name": "Detector #130 (I-15)"
+  },
+  {
+    "id": 131,
+    "corridor": "I-15 Freeway",
+    "lat": 34.11169,
+    "lon": -117.5405,
+    "name": "Detector #131 (I-15)"
+  },
+  {
+    "id": 132,
+    "corridor": "I-15 Freeway",
+    "lat": 34.1155,
+    "lon": -117.53982,
+    "name": "Detector #132 (I-15)"
+  },
+  {
+    "id": 133,
+    "corridor": "I-15 Freeway",
+    "lat": 34.11921,
+    "lon": -117.53853,
+    "name": "Detector #133 (I-15)"
+  },
+  {
+    "id": 134,
+    "corridor": "I-15 Freeway",
+    "lat": 34.12292,
+    "lon": -117.53723,
+    "name": "Detector #134 (I-15)"
+  },
+  {
+    "id": 135,
+    "corridor": "I-15 Freeway",
+    "lat": 34.12663,
+    "lon": -117.53593,
+    "name": "Detector #135 (I-15)"
+  },
+  {
+    "id": 136,
+    "corridor": "I-15 Freeway",
+    "lat": 34.13034,
+    "lon": -117.53463,
+    "name": "Detector #136 (I-15)"
+  },
+  {
+    "id": 137,
+    "corridor": "I-15 Freeway",
+    "lat": 34.13405,
+    "lon": -117.53333,
+    "name": "Detector #137 (I-15)"
+  },
+  {
+    "id": 138,
+    "corridor": "I-15 Freeway",
+    "lat": 34.13756,
+    "lon": -117.53143,
+    "name": "Detector #138 (I-15)"
+  },
+  {
+    "id": 139,
+    "corridor": "I-15 Freeway",
+    "lat": 34.141,
+    "lon": -117.52931,
+    "name": "Detector #139 (I-15)"
+  },
+  {
+    "id": 140,
+    "corridor": "I-15 Freeway",
+    "lat": 34.14444,
+    "lon": -117.52719,
+    "name": "Detector #140 (I-15)"
+  },
+  {
+    "id": 141,
+    "corridor": "I-15 Freeway",
+    "lat": 34.14788,
+    "lon": -117.52507,
+    "name": "Detector #141 (I-15)"
+  },
+  {
+    "id": 142,
+    "corridor": "I-15 Freeway",
+    "lat": 34.15104,
+    "lon": -117.52241,
+    "name": "Detector #142 (I-15)"
+  },
+  {
+    "id": 143,
+    "corridor": "I-15 Freeway",
+    "lat": 34.1542,
+    "lon": -117.51972,
+    "name": "Detector #143 (I-15)"
+  },
+  {
+    "id": 144,
+    "corridor": "I-15 Freeway",
+    "lat": 34.15735,
+    "lon": -117.51703,
+    "name": "Detector #144 (I-15)"
+  },
+  {
+    "id": 145,
+    "corridor": "I-15 Freeway",
+    "lat": 34.16051,
+    "lon": -117.51434,
+    "name": "Detector #145 (I-15)"
+  },
+  {
+    "id": 146,
+    "corridor": "I-15 Freeway",
+    "lat": 34.16366,
+    "lon": -117.51166,
+    "name": "Detector #146 (I-15)"
+  },
+  {
+    "id": 147,
+    "corridor": "I-15 Freeway",
+    "lat": 34.16682,
+    "lon": -117.50897,
+    "name": "Detector #147 (I-15)"
+  },
+  {
+    "id": 148,
+    "corridor": "I-15 Freeway",
+    "lat": 34.16997,
+    "lon": -117.50628,
+    "name": "Detector #148 (I-15)"
+  },
+  {
+    "id": 149,
+    "corridor": "I-15 Freeway",
+    "lat": 34.17313,
+    "lon": -117.50359,
+    "name": "Detector #149 (I-15)"
+  },
+  {
+    "id": 150,
+    "corridor": "I-15 Freeway",
+    "lat": 34.17595,
+    "lon": -117.50049,
+    "name": "Detector #150 (I-15)"
+  },
+  {
+    "id": 151,
+    "corridor": "I-15 Freeway",
+    "lat": 34.17827,
+    "lon": -117.49677,
+    "name": "Detector #151 (I-15)"
+  },
+  {
+    "id": 152,
+    "corridor": "I-15 Freeway",
+    "lat": 34.1806,
+    "lon": -117.49305,
+    "name": "Detector #152 (I-15)"
+  },
+  {
+    "id": 153,
+    "corridor": "I-15 Freeway",
+    "lat": 34.18292,
+    "lon": -117.48933,
+    "name": "Detector #153 (I-15)"
+  },
+  {
+    "id": 154,
+    "corridor": "I-15 Freeway",
+    "lat": 34.18525,
+    "lon": -117.48561,
+    "name": "Detector #154 (I-15)"
+  },
+  {
+    "id": 155,
+    "corridor": "I-15 Freeway",
+    "lat": 34.18757,
+    "lon": -117.48188,
+    "name": "Detector #155 (I-15)"
+  },
+  {
+    "id": 156,
+    "corridor": "I-15 Freeway",
+    "lat": 34.1899,
+    "lon": -117.47816,
+    "name": "Detector #156 (I-15)"
+  },
+  {
+    "id": 157,
+    "corridor": "I-15 Freeway",
+    "lat": 34.19222,
+    "lon": -117.47444,
+    "name": "Detector #157 (I-15)"
+  },
+  {
+    "id": 158,
+    "corridor": "I-15 Freeway",
+    "lat": 34.19455,
+    "lon": -117.47072,
+    "name": "Detector #158 (I-15)"
+  },
+  {
+    "id": 159,
+    "corridor": "I-15 Freeway",
+    "lat": 34.19724,
+    "lon": -117.46739,
+    "name": "Detector #159 (I-15)"
+  },
+  {
+    "id": 160,
+    "corridor": "I-15 Freeway",
+    "lat": 34.20001,
+    "lon": -117.46415,
+    "name": "Detector #160 (I-15)"
+  },
+  {
+    "id": 161,
+    "corridor": "I-15 Freeway",
+    "lat": 34.20279,
+    "lon": -117.46091,
+    "name": "Detector #161 (I-15)"
+  },
+  {
+    "id": 162,
+    "corridor": "I-15 Freeway",
+    "lat": 34.20557,
+    "lon": -117.45767,
+    "name": "Detector #162 (I-15)"
+  },
+  {
+    "id": 163,
+    "corridor": "I-15 Freeway",
+    "lat": 34.20834,
+    "lon": -117.45443,
+    "name": "Detector #163 (I-15)"
+  },
+  {
+    "id": 164,
+    "corridor": "I-15 Freeway",
+    "lat": 34.21112,
+    "lon": -117.4512,
+    "name": "Detector #164 (I-15)"
+  },
+  {
+    "id": 165,
+    "corridor": "I-15 Freeway",
+    "lat": 34.21389,
+    "lon": -117.44796,
+    "name": "Detector #165 (I-15)"
+  },
+  {
+    "id": 166,
+    "corridor": "I-15 Freeway",
+    "lat": 34.21667,
+    "lon": -117.44472,
+    "name": "Detector #166 (I-15)"
+  },
+  {
+    "id": 167,
+    "corridor": "I-15 Freeway",
+    "lat": 34.21945,
+    "lon": -117.44148,
+    "name": "Detector #167 (I-15)"
+  },
+  {
+    "id": 168,
+    "corridor": "I-15 Freeway",
+    "lat": 34.22222,
+    "lon": -117.43824,
+    "name": "Detector #168 (I-15)"
+  },
+  {
+    "id": 169,
+    "corridor": "I-15 Freeway",
+    "lat": 34.225,
+    "lon": -117.435,
+    "name": "Detector #169 (I-15)"
+  }
+]
